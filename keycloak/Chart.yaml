@@ -2,7 +2,7 @@ apiVersion: v2
 name: keycloak
 description: A Helm chart for Keycloak using SamSoft hardened Docker image (runs as UID 1001)
 type: application
-version: 1.4.2
+version: 1.5.0
 appVersion: "26.7.4"
 keywords:
   - keycloak

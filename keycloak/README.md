@@ -75,7 +75,7 @@ The following tables document all available configuration options in `values.yam
 | `commonLabels` | object | `{}` | Labels to add to all deployed objects |
 | `commonAnnotations` | object | `{}` | Annotations to add to all deployed objects |
 | `clusterDomain` | string | `"cluster.local"` | Default Kubernetes cluster domain |
-| `extraDeploy` | array | `[]` | Array of extra objects to deploy with the release |
+| `extraDeploy` | array | `[]` | Extra Kubernetes objects to deploy with the release, rendered with `tpl` (for example a second Ingress that limits `/admin` to a VPN) |
 | `diagnosticMode.enabled` | boolean | `false` | Enable diagnostic mode (all probes disabled, command overridden) |
 | `diagnosticMode.command` | array | `["sleep"]` | Command to override all containers in diagnostic mode |
 | `diagnosticMode.args` | array | `["infinity"]` | Args to override all containers in diagnostic mode |
@@ -604,6 +604,12 @@ resources:
 - Passwords are passed via `secretKeyRef` environment variables (Keycloak does not support `_FILE` suffix env vars natively)
 
 ## Upgrading
+
+### To 1.5.0
+
+- **New**: `extraDeploy` is now rendered. The value was documented before but nothing deployed it, so any objects you had listed there are created on upgrade. Each item is rendered with `tpl`, so it can use `{{ include "keycloak.fullname" . }}` and other templates.
+- **Why**: Keycloak recommends exposing only `/realms/` and `/resources/` publicly, and keeping `/admin/` off the public proxy. With `extraDeploy`, a second Ingress can serve `/admin` and `/realms/master` behind `nginx.ingress.kubernetes.io/whitelist-source-range`, while `ingress.path` serves the public paths.
+- **Unchanged**: No other values were added, renamed or removed, and the default image is unchanged.
 
 ### To 1.4.2
 
