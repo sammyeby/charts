@@ -1,10 +1,10 @@
 dependencies:
 - name: casepack-api
   repository: oci://ghcr.io/sammyeby/charts
-  version: 0.35.1
+  version: 0.37.0
 - name: casepack-spa
   repository: oci://ghcr.io/sammyeby/charts
-  version: 0.35.0
+  version: 0.36.0
 - name: postgresql
   repository: oci://ghcr.io/sammyeby/charts
   version: 2.3.2
@@ -17,5 +17,5 @@ dependencies:
 - name: seaweedfs
   repository: https://seaweedfs.github.io/seaweedfs/helm
   version: 4.34.0
-digest: sha256:76c9aad5fabe8860302439bb708e34a8baba329e350f19932e9ed79203d26714
-generated: "2026-11-26T11:41:33.058318+01:00"
+digest: sha256:11eee00ad6a8a4d21ec15fbb55188d6a215e6fb338da4508b37260bffac765f3
+generated: "2026-12-11T08:27:19.431675+01:00"
