@@ -5,6 +5,61 @@ entries:
       artifacthub.io/category: security
       artifacthub.io/license: Proprietary
     apiVersion: v2
+    appVersion: 0.8.11
+    created: "2026-12-12T21:00:19.702887474Z"
+    dependencies:
+    - name: casepack-api
+      repository: oci://ghcr.io/sammyeby/charts
+      version: 0.38.0
+    - name: casepack-spa
+      repository: oci://ghcr.io/sammyeby/charts
+      version: 0.36.0
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: oci://ghcr.io/sammyeby/charts
+      version: 2.3.2
+    - condition: keycloak.enabled
+      name: keycloak
+      repository: oci://ghcr.io/sammyeby/charts
+      version: 1.4.1
+    - condition: gotenberg.enabled
+      name: gotenberg
+      repository: oci://ghcr.io/sammyeby/charts
+      version: 0.2.0
+    - condition: seaweedfs.enabled
+      name: seaweedfs
+      repository: https://seaweedfs.github.io/seaweedfs/helm
+      version: 4.34.0
+    description: CasePack — multi-tenant incident evidence management platform for
+      MSPs. Deploys the full stack in one command.
+    digest: fc7ba335f4d364d0903159f095bbeb3d9e47c1f65195e05ed00fb293ed5c46c2
+    home: https://casepack.app
+    icon: https://casepack.app/apple-touch-icon.png
+    keywords:
+    - casepack
+    - incident-reporting
+    - incident-management
+    - evidence
+    - nis2
+    - msp
+    - multi-tenant
+    - keycloak
+    - seaweedfs
+    - self-host
+    maintainers:
+    - name: SamSoft Technologies
+      url: https://github.com/sammyeby
+    name: casepack
+    sources:
+    - https://github.com/sammyeby/casepack
+    type: application
+    urls:
+    - https://github.com/sammyeby/charts/releases/download/casepack-0.8.11/casepack-0.8.11.tgz
+    version: 0.8.11
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/license: Proprietary
+    apiVersion: v2
     appVersion: 0.8.10
     created: "2026-12-11T09:34:49.911477809Z"
     dependencies:
@@ -1040,6 +1095,37 @@ entries:
     - https://github.com/bysamio/charts/releases/download/casepack-0.1.0/casepack-0.1.0.tgz
     version: 0.1.0
   casepack-api:
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/license: Proprietary
+    apiVersion: v2
+    appVersion: 0.38.0
+    created: "2026-12-12T21:00:20.003000371Z"
+    description: CasePack API — Java backend for incident reporting and evidence management
+      for MSPs
+    digest: a9ae4ffd885669e0714b91c97fb35f35cb61c888b09a7fb6f12b0206e9da322f
+    home: https://github.com/sammyeby/casepack-api
+    icon: https://casepack.app/apple-touch-icon.png
+    keywords:
+    - casepack
+    - incident-management
+    - evidence
+    - nis2
+    - msp
+    - compliance
+    - multi-tenant
+    - keycloak
+    - s3
+    maintainers:
+    - name: SamSoft Technologies
+      url: https://github.com/sammyeby
+    name: casepack-api
+    sources:
+    - https://github.com/sammyeby/casepack-api
+    type: application
+    urls:
+    - https://github.com/sammyeby/charts/releases/download/casepack-api-0.38.0/casepack-api-0.38.0.tgz
+    version: 0.38.0
   - annotations:
       artifacthub.io/category: security
       artifacthub.io/license: Proprietary
@@ -4819,4 +4905,4 @@ entries:
     urls:
     - https://github.com/bysamio/charts/releases/download/wordpress-1.0.4/wordpress-1.0.4.tgz
     version: 1.0.4
-generated: "2026-12-11T19:50:35.535332586Z"
+generated: "2026-12-12T21:00:20.003518852Z"
