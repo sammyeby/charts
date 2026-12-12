@@ -2092,6 +2092,30 @@ entries:
       artifacthub.io/category: security
       artifacthub.io/license: Proprietary
     apiVersion: v2
+    appVersion: 0.16.0
+    created: "2026-12-12T22:00:22.060519569Z"
+    description: CasePack Docs — Documentation for CasePack - Incident reporting,
+      evidence management for MSPs.
+    digest: c4f01ba5dffbd8d1a9831a548d4a4325372020ca9e25a8940660ab6386ac037d
+    home: https://docs.casepack.app
+    icon: https://casepack.app/apple-touch-icon.png
+    keywords:
+    - casepack
+    - documentation
+    maintainers:
+    - name: SamSoft Technologies
+      url: https://github.com/sammyeby
+    name: casepack-docs
+    sources:
+    - https://github.com/sammyeby/casepack-docs
+    type: application
+    urls:
+    - https://github.com/sammyeby/charts/releases/download/casepack-docs-0.16.0/casepack-docs-0.16.0.tgz
+    version: 0.16.0
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/license: Proprietary
+    apiVersion: v2
     appVersion: 0.15.0
     created: "2026-12-11T19:50:35.535083323Z"
     description: CasePack Docs — Documentation for CasePack - Incident reporting,
@@ -4905,4 +4929,4 @@ entries:
     urls:
     - https://github.com/bysamio/charts/releases/download/wordpress-1.0.4/wordpress-1.0.4.tgz
     version: 1.0.4
-generated: "2026-12-12T21:00:20.003518852Z"
+generated: "2026-12-12T22:00:22.060738291Z"
